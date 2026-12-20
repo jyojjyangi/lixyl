@@ -345,32 +345,6 @@ window.PROMPTS = [
   "updated": 1796412826536
  },
  {
-  "id": "mx9ehfevaga2t2",
-  "body": "1boy, 1girl, couple, matching outfits, cute, kawaii, sitting side-by-side, indoors, at desk, open diary, notebook, exchange diary, hand on own knee, stickers, envelope, scattered papers, ribbon, pastel colors, light purple theme, light blue, white theme, soft lighting, window light, snowflakes, cozy, wide shot, simple background, white background, flat color, soft shading, thin outline, very aesthetic, masterpiece, no text, very aesthetic, masterpiece, no text",
-  "chars": [
-   {
-    "body": "grey cabbie hat, fake animal ears, dog ears, bone hair ornament, paw print badge, white shirt, vertical-striped shirt, sleeves past wrists, grey vest, torn clothes, frayed hem, star print necktie, black shorts, torn shorts, striped leg warmers, bandaid on leg, black shoes",
-    "name": "남",
-    "neg": ""
-   },
-   {
-    "body": "white cabbie hat, fake animal ears, dog ears, snowflake hair ornament, paw print badge, white shirt, vertical-striped shirt, sleeves past wrists, light blue vest, torn clothes, frayed hem, star print necktie, white shorts, striped leg warmers, bandaid on leg, light blue ribbon, white shoes,",
-    "name": "여",
-    "neg": ""
-   }
-  ],
-  "created": 1796413950535,
-  "imgs": [
-   "c:ef723423588f18abac6c3c4fc3f004c0"
-  ],
-  "memo": "",
-  "neg": "",
-  "nsfw": false,
-  "ppl": 2,
-  "title": "러브로그",
-  "updated": 1796413950535
- },
- {
   "id": "mx9el74tab1ka6",
   "body": "magazine cover, {{graphic design}}, {typography}, editorial layout, fashion magazine, text, english text, barcode, {from above}, overhead view, characters filling the frame,\nTwo people lying on their backs on the floor of a closed aquarium at night, heads touching, bodies pointing in opposite directions so one face is upside-down. Their fingertips touch above their heads. Rippling blue caustic light from a giant tank falls across their bodies and clothes, with jellyfish silhouettes glowing at the edges.\nA minimalist art magazine cover. A large thin serif masthead \"MIDNIGHT AQUARIUM\" running vertically along the right edge. A small white \"02\" in the top left corner. Cover lines in the bottom left: \"THE BLUE ISSUE\", \"where light sinks slowly\". A barcode box in the bottom right with \"VOL.02 FEB 2027\". A thin white border inset around the whole image.\nblue theme, dark, caustics, glowing, film grain, masterpiece, best quality, very aesthetic, teXt: MIDNIGHT AQUARIUM\n\n02\n\nTHE BLUE ISSUE\n\nwhere light sinks slowly\n\nVOL.02 FEB 2027",
   "chars": [
