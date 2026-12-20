@@ -371,38 +371,6 @@ window.PROMPTS = [
   "updated": 1796414148066
  },
  {
-  "id": "mxao7sgmghnm4n",
-  "body": "black military uniform, long uniform, black military cap, black dress shirt, white tie, gold trim, yellow armband, black pants, black shoes,",
-  "chars": [],
-  "created": 1796490763222,
-  "imgs": [
-   "c:43f91ed586ac4c0d7f84b584848fd431"
-  ],
-  "kind": "outfit",
-  "memo": "",
-  "neg": "",
-  "nsfw": false,
-  "ppl": 1,
-  "title": "제복 (어)",
-  "updated": 1796490965589
- },
- {
-  "id": "mxaobwdgnmc3jh",
-  "body": "black military uniform, white dress shirt, black tie, gold trim, yellow armband, black skirt, black shoes,",
-  "chars": [],
-  "created": 1796490954916,
-  "imgs": [
-   "c:c167ea5c7e4329dffbfed18d236e4937"
-  ],
-  "kind": "outfit",
-  "memo": "",
-  "neg": "",
-  "nsfw": false,
-  "ppl": 1,
-  "title": "제복 (스)",
-  "updated": 1796490954916
- },
- {
   "id": "mxdn8yqvk8gltk",
   "body": "Two original characters, A and B. Preserve their distinct appearances and outfits.\nJapanese manga volume 1 cover, quiet summer coming-of-age story. Both characters' faces are completely inside the canvas and uncropped.\n\n[COMPOSITION]\nMedium shot. A sits on the left side of the frame, B stands on the right side slightly behind him. Both are seen from the waist up. Clear space between A's head and the left edge of the canvas.\n\n[CHARACTER A]\nA is a boy sitting on a wooden bus stop bench, body turned slightly away from the camera, head turned back toward the viewer in three-quarter view. Short-sleeved white school shirt, unbuttoned collar, white earphones. Half-lidded, annoyed eyes, faint blush, closed mouth.\n\n[CHARACTER B]\nB is a girl in a summer sailor uniform, leaning forward over A's shoulder from behind. She presses a light-blue ice pop directly against A's cheek; the ice pop touches his cheek. She looks at the viewer with softly narrowed eyes and a calm, teasing smile.\n\n[BACKGROUND]\nRural bus stop in midsummer, rusted bus stop sign, green rice fields, power lines, deep blue sky with large white cumulonimbus clouds, bright noon sunlight.\n\n[TITLE]\nVertical Japanese title reading exactly 「八月のバス停」 along the right edge, thin white Mincho serif, no shadow.\n\n[FINISH]\nClean manga line art, soft watercolor shading, limited palette of sky blue, white and soft green, light film grain.",
   "chars": [],
@@ -531,5 +499,79 @@ window.PROMPTS = [
   "memo": "",
   "created": 1797447756321,
   "updated": 1797447756321
+ },
+ {
+  "body": "ivory idol costume, 1.2::fur-trimmed short coat::, gold clockwork gear accents, red velvet ribbon, christmas ornament brooch, fluffy fur capelet, music box key on back, white gloves, plaid shorts, fur boots, holding a snow globe A christmas music box doll concept idol costume, cozy and festive.",
+  "chars": [],
+  "created": 1797778908252,
+  "imgs": [
+   "c:b10086d9199e05217678a99cba8a76b2",
+   "c:da6b471f5152f6cbec2387d9db8f7953",
+   "c:7ddd48b175a374c91e4abb3d633ec852"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "겨울...",
+  "updated": 1797778908252,
+  "id": "mxvz57j16hnt9h"
+ },
+ {
+  "body": "wonderland idol costume, checkered waistcoat, 1.2::pocket watch chains::, playing card suit brooches, frilled cravat, mini top hat with ribbon tilted, asymmetrical tailcoat, mismatched striped socks, ankle boots, holding a teacup A tea party themed limited idol costume, whimsical and playful.",
+  "chars": [],
+  "created": 1797779600637,
+  "imgs": [
+   "c:2478944b48d7769db3f6f184c7c0e8e0",
+   "c:abd15235950718864fed881007de23e6"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "앨리스",
+  "updated": 1797779600637,
+  "id": "mxvzk1rxa2d0z1"
+ },
+ {
+  "body": "pastel candy shop idol costume, 1.2::fluffy cotton candy capelet::, swirl lollipop brooch, striped puffy sleeves, layered frills, candy wrapper ribbons, star sprinkles decoration, pastel beret, puffy pants, striped tights, round shoes, holding a giant lollipop A cotton candy themed idol costume, sugary and dreamy.",
+  "chars": [],
+  "created": 1797779767322,
+  "imgs": [
+   "c:0d2db8c8b53c3ce7d64d607d9cc2a92a",
+   "c:406ff8016c5a856064d1293ee87b9a58"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "솜사탕후와후와",
+  "updated": 1797779767322,
+  "id": "mxvznme2nl89ii"
+ },
+ {
+  "body": "snow fairy idol costume, 1.2::white fluffy fur cloak::, snowflake crystal brooch, pale blue layered frills, pom-pom ties, fur earmuffs, fluffy mittens, puffy pants, fur boots, holding a small snowman A winter snow fairy concept idol costume, fluffy and sparkling.",
+  "chars": [],
+  "created": 1797780468935,
+  "imgs": [
+   "c:896b8dee7ebe049b6752e4ebef98d16c",
+   "c:10400637e3c968883ba093b117e071d4",
+   "c:3015ca221ed54c5f18f95cb44062ac8b"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "겨울폭닥",
+  "updated": 1797780468935,
+  "id": "mxw02nrbvn5ayo"
  }
 ];
