@@ -665,5 +665,143 @@ window.PROMPTS = [
   "title": "큼4",
   "updated": 1798210889127,
   "id": "my34c23rhl013z"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, fashion lookbook collage, The same girl in the same outfit is shown twice. A huge cropped close-up of her face fills the right side, hiding her mouth behind her scarf. On the left, one smaller full body figure of her stands holding her skirt hem, overlapping the close-up. sticker-like white outline, plaid fabric swatches, ribbon scraps, buttons, christmas ornaments, dotted line, limited palette, deep red and ivory theme, white background, geometric color blocks, sharp lineart, cel shading, high complexity",
+  "chars": [
+   {
+    "body": "ivory quilted jacket, red heart buttons, scalloped collar, plaid scarf, long red plaid tiered skirt, white lace underskirt with ribbon ties, red mini crossbody bag, fluffy ivory beret with red velvet bow, white socks, black platform mary janes",
+    "name": "의상",
+    "neg": ""
+   }
+  ],
+  "created": 1798217630290,
+  "imgs": [
+   "c:2a0d2499207be188d7e97bdaebe1e42f"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "룩북1",
+  "updated": 1798217630290,
+  "id": "my38cjmaap6l4q"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, fashion lookbook collage, The same girl in the same outfit is shown twice. A huge tilted close-up of her face fills the upper left, chin on her hand, bored expression. At the lower right, one smaller full body figure of her crouches, looking up at the viewer. torn paper, safety pins, masking tape, star stickers, halftone, limited palette, burgundy and black theme with off-white accents, off-white background, black panel, sharp lineart, cel shading, high contrast, high complexity",
+  "chars": [
+   {
+    "body": "wide turtleneck, handkerchief hem, layered silver chains, off-white tiered lace skirt, wooden toy charm bag, black lace fingerless gloves, black tights, slouchy buckled knee boots",
+    "name": "의상",
+    "neg": ""
+   }
+  ],
+  "created": 1798217813470,
+  "imgs": [
+   "c:1d1305c1b37d957ec4edd6c470e15fda"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "룩북2",
+  "updated": 1798217813470,
+  "id": "my38ggymys6ykx"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, fashion lookbook collage, The same girl in the same outfit is shown twice. A large close-up of her face fills the lower half, looking up and reaching out one hand. In the upper half, one smaller full body figure of her floats in the air, long ribbons trailing behind. star charms, flowing ribbons, constellation lines, limited palette, navy blue and cream theme with rose gold accents, cream background, thin ornamental frame, delicate lineart, soft cel shading, high complexity",
+  "chars": [
+   {
+    "body": "navy corset dress, cream high frilled collar, navy satin bow, cream puffy detached sleeves, long blue ribbons on wrists, rose gold star chain draped on skirt, scalloped hem, cream petticoat, pale blue tights, navy heels with ankle ribbons",
+    "name": "의상",
+    "neg": ""
+   }
+  ],
+  "created": 1798217863732,
+  "imgs": [
+   "c:beb61febf53eb8b1a2bf886b18157674"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "룩북3",
+  "updated": 1798217863732,
+  "id": "my38hjqsimvscc"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, fashion lookbook collage, The same girl in the same outfit is shown twice. A huge close-up of her expressionless face fills the left side, one gloved hand on her cheek. At the lower right, one smaller full body figure of her makes a doll-like curtsey. antique frames, lace doilies, roses, old keys, limited palette, black and ivory theme with antique gold accents, pale gray background, sharp lineart, muted colors, cel shading, high contrast, high complexity",
+  "chars": [
+   {
+    "body": "black short cape with oversized bow, ivory ruffled neck collar, black overdress with gold trim, ivory pleated front panel, sheer black bell sleeves, rose corsage, black lace gloves, black head bow with gold trim, black tights, lace-up boots",
+    "name": "의상",
+    "neg": ""
+   }
+  ],
+  "created": 1798218156001,
+  "imgs": [
+   "c:bf7c429b8210d9d725699c43a1ee303a"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "룩북4",
+  "updated": 1798218156001,
+  "id": "my38nt9ds9nho2"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, fashion lookbook collage, The same girl in the same outfit is shown twice. A huge close-up of her face fills the upper right, happily biting a cookie. At the lower left, one smaller full body figure of her sits hugging a deer plush. teacup, cookies, acorns, stitched patches, dashed grid background, limited palette, milk brown and cranberry theme with cream accents, soft textured shading, clean lineart, high complexity",
+  "chars": [
+   {
+    "body": "brown plaid pinafore dress, cream balloon sleeves laced with cranberry ribbons, acorn-shaped pockets with lace trim, small bows along hem, brown plaid bonnet with cream frills, small plush antlers on bonnet, cranberry ribbon tied under chin, frilled socks, round-toe strap shoes",
+    "name": "",
+    "neg": ""
+   }
+  ],
+  "created": 1798218184505,
+  "imgs": [
+   "c:4131c3b418360c0d4e9076bec43afa77"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "룩북5",
+  "updated": 1798218184505,
+  "id": "my38of95fuae0f"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, fashion lookbook collage, The same girl in the same outfit is shown twice. A huge fisheye close-up of her face fills the lower right, peace sign near her face, tongue out. At the upper left, one smaller full body figure of her jumps energetically, holding a bunny plush. star stickers, heart stickers, scribbles, lace tape, checkered strip, halftone, limited palette, baby pink and black theme with white accents, white background, bold lineart, cel shading, high contrast, high complexity",
+  "chars": [
+   {
+    "body": "oversized baby pink mohair cardigan, black stitch embroidery, bat-shaped pockets, black frilled blouse, black tiered skirt, star necklace, fluffy black trapper hat with pink bow, black tights, long pink faux fur leg warmers with black ribbons, platform shoes",
+    "name": "",
+    "neg": ""
+   }
+  ],
+  "created": 1798218249025,
+  "imgs": [
+   "c:45e5ab205429ac7123bc641d3ef81a91"
+  ],
+  "kind": "outfit",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "룩북6",
+  "updated": 1798218249025,
+  "id": "my38pt1dw934v2"
  }
 ];
