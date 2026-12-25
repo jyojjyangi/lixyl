@@ -573,5 +573,97 @@ window.PROMPTS = [
   "title": "겨울폭닥",
   "updated": 1797780468935,
   "id": "mxw02nrbvn5ayo"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, The same girl is shown twice in one collage illustration. A huge cropped close-up of her face fills the left side, and a smaller full body figure of her sits on a giant gift box at the lower right, overlapping the close-up. In the close-up she bites the end of a red satin ribbon and looks at the viewer with a teasing smile. In the full body view she hugs her knees, happy, eyes closed. christmas, gift box, ribbon, scattered ornaments, limited palette, crimson and cream theme, white background, geometric color blocks, checkered strip, thin border lines, faint monochrome sketch panels, sharp lineart, cel shading, high contrast, high complexity",
+  "chars": [
+   {
+    "body": "crimson velvet dress, white fur trim, puffy short sleeves, layered frilled skirt, white lace petticoat, large satin bow on chest, gift ribbon wrapped around waist, short fur-trimmed capelet, pom pom (clothes), lace choker, small bell, white lace gloves, white frilled thighhighs, red mary janes, fur cuffs on ankles, lace-trimmed hair ribbon",
+    "name": "",
+    "neg": ""
+   }
+  ],
+  "created": 1798210597179,
+  "imgs": [
+   "c:acb9e3a4e976fc22c2bbf6bed001f96e"
+  ],
+  "kind": "sfw",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "큼1",
+  "updated": 1798210597179,
+  "id": "my345su3t3q64t"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, The same girl is shown twice in one collage illustration. A huge close-up of her face fills the right side, peeking out from under her hood, holding a letter over her mouth, blushing with upturned eyes. On the left, a smaller full body figure of her leaps through the air, cape spreading wide, gifts spilling from her basket. christmas, wrapped gifts, envelope, wax seal, falling snow, limited palette, vivid red and white theme with black accents, white background, postage stamp border, geometric color blocks, faint monochrome sketch panels, sharp lineart, cel shading, high contrast, high complexity",
+  "chars": [
+   {
+    "body": "red hooded cape, thick white fur trim, scalloped lace cape lining, large ribbon tie with pom poms at neck, white frilled dress, red corset belt, puffy sleeves, layered petticoat, heart-shaped lace apron, white fur muff hanging from ribbon, red fingerless gloves, white lace tights, red lace-up boots with fur cuffs",
+    "name": "",
+    "neg": ""
+   }
+  ],
+  "created": 1798210633542,
+  "imgs": [
+   "c:a6a57a503790d0b9ffc2993fe27a0471"
+  ],
+  "kind": "sfw",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "큼2",
+  "updated": 1798210633542,
+  "id": "my346kw6miz1r1"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, The same girl is shown twice in one collage illustration. A huge tilted close-up of her face fills the right side, whipped cream on her cheek, tongue out, holding a gingerbread cookie near her mouth. On the left, a smaller full body figure of her stands on one leg, carrying a stack of oversized cookies and looking flustered as it wobbles. gingerbread cookie, candy cane, icing, macaron, whipped cream, limited palette, cocoa brown and milky pink theme, cream background, gingham pattern panel, scalloped border, sticker-like white outline, faint monochrome sketch panels, sharp lineart, cel shading, high complexity",
+  "chars": [
+   {
+    "body": "cocoa brown dress, milky pink frilled apron, icing-shaped white lace trim, gingerbread cookie appliques, candy-shaped buttons, puffy sleeves, peter pan collar, striped ribbon tie, large back bow, scalloped skirt hem, layered petticoat, fluffy brown fur cuffs, oven mitts hanging from waist, striped thighhighs, fluffy boots with pom poms, frilled mob cap with cherry ornament",
+    "name": "",
+    "neg": ""
+   }
+  ],
+  "created": 1798210676337,
+  "imgs": [
+   "c:29983b49c11c6964ad4e31c35c419d64"
+  ],
+  "kind": "sfw",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "큼3",
+  "updated": 1798210676337,
+  "id": "my347hwx64lqwl"
+ },
+ {
+  "body": "1girl, multiple views, 1.3::close-up and full body::, zoom layer, The same girl is shown twice in one collage illustration. A huge close-up of her face fills the lower left, mouth open in awe, a glowing star cupped in her hands lighting her face from below. At the upper right, a smaller full body figure of her hangs from a crescent moon by one hand, catching shooting stars in a glass jar. new year, shooting star, crescent moon, star jar, starry sky, constellation lines, limited palette, midnight blue and gold theme with cream accents, white margin, circular frames, faint monochrome sketch panels, sharp lineart, cel shading, light from below, high contrast, high complexity",
+  "chars": [
+   {
+    "body": "midnight blue hooded cloak, constellation embroidery, starry sky print inside cloak, gold star clasp, cream fur trim, cream frilled dress, star-shaped skirt hem, sheer gold tulle layer, puffy sleeves, dangling star charms, ribbon belt with small lantern, cream lace gloves, fluffy leg warmers, navy round-toe shoes with star buckles",
+    "name": "",
+    "neg": ""
+   }
+  ],
+  "created": 1798210889127,
+  "imgs": [
+   "c:9d9d2ad88a1d11406a92f77e92aebef4"
+  ],
+  "kind": "sfw",
+  "memo": "",
+  "neg": "",
+  "nsfw": false,
+  "ppl": 1,
+  "priv": false,
+  "title": "큼4",
+  "updated": 1798210889127,
+  "id": "my34c23rhl013z"
  }
 ];
